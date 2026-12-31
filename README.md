@@ -8,6 +8,7 @@ SpotViewer shows the spots and comments of the Dutch Usenet community Spotnet. Y
 
 - An account with a Usenet provider. Fill in its server, your user name and your password under *Settings*.
 - Optional: [SABnzbd](https://sabnzbd.org), for downloading. SpotViewer shows its queue and history and finds it by itself on the same computer.
+- Optional: [tinyMediaManager](https://www.tinymediamanager.org), to see which movies and episodes you already have. SpotViewer reads its lists when it is on the same computer; they stay there.
 
 The first time, SpotViewer fetches the whole history of spots, newest first. You can use it meanwhile.
 
@@ -21,6 +22,6 @@ Your password is kept in the password store of your computer (on Linux without o
 
 ## Made with
 
-[OpenJDK](https://openjdk.org) and [JavaFX](https://openjfx.io) (GPL 2 with Classpath Exception), [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) (Apache 2.0) and emoticons from [Noto Emoji](https://github.com/googlefonts/noto-emoji). The layout and categories follow [Spotweb](https://github.com/spotweb/spotweb).
+[OpenJDK](https://openjdk.org) and [JavaFX](https://openjfx.io) (GPL 2 with Classpath Exception), [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) (Apache 2.0), [H2 MVStore](https://h2database.com) (MPL 2.0 or EPL 1.0) and emoticons from [Noto Emoji](https://github.com/googlefonts/noto-emoji). The layout and categories follow [Spotweb](https://github.com/spotweb/spotweb).
 
 This page only has the installers.
